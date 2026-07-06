@@ -1,0 +1,1723 @@
+{
+  "directed": false,
+  "multigraph": false,
+  "graph": {},
+  "nodes": [
+    {
+      "label": "package.json",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "package",
+      "community": 1,
+      "norm_label": "package.json"
+    },
+    {
+      "label": "name",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L2",
+      "_origin": "ast",
+      "id": "package_name",
+      "community": 1,
+      "norm_label": "name"
+    },
+    {
+      "label": "version",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L3",
+      "_origin": "ast",
+      "id": "package_version",
+      "community": 1,
+      "norm_label": "version"
+    },
+    {
+      "label": "private",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L4",
+      "_origin": "ast",
+      "id": "package_private",
+      "community": 1,
+      "norm_label": "private"
+    },
+    {
+      "label": "scripts",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L5",
+      "_origin": "ast",
+      "id": "package_scripts",
+      "community": 1,
+      "norm_label": "scripts"
+    },
+    {
+      "label": "dev",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L6",
+      "_origin": "ast",
+      "id": "package_scripts_dev",
+      "community": 1,
+      "norm_label": "dev"
+    },
+    {
+      "label": "build",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L7",
+      "_origin": "ast",
+      "id": "package_scripts_build",
+      "community": 1,
+      "norm_label": "build"
+    },
+    {
+      "label": "start",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L8",
+      "_origin": "ast",
+      "id": "package_scripts_start",
+      "community": 1,
+      "norm_label": "start"
+    },
+    {
+      "label": "lint",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L9",
+      "_origin": "ast",
+      "id": "package_scripts_lint",
+      "community": 1,
+      "norm_label": "lint"
+    },
+    {
+      "label": "dependencies",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L11",
+      "_origin": "ast",
+      "id": "package_dependencies",
+      "community": 3,
+      "norm_label": "dependencies"
+    },
+    {
+      "label": "framer-motion",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L12",
+      "_origin": "ast",
+      "id": "package_dependencies_framer_motion",
+      "community": 3,
+      "norm_label": "framer-motion"
+    },
+    {
+      "label": "next",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L13",
+      "_origin": "ast",
+      "id": "package_dependencies_next",
+      "community": 3,
+      "norm_label": "next"
+    },
+    {
+      "label": "react",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L14",
+      "_origin": "ast",
+      "id": "package_dependencies_react",
+      "community": 3,
+      "norm_label": "react"
+    },
+    {
+      "label": "react-dom",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L15",
+      "_origin": "ast",
+      "id": "package_dependencies_react_dom",
+      "community": 3,
+      "norm_label": "react-dom"
+    },
+    {
+      "label": "recharts",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L16",
+      "_origin": "ast",
+      "id": "package_dependencies_recharts",
+      "community": 3,
+      "norm_label": "recharts"
+    },
+    {
+      "label": "devDependencies",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L18",
+      "_origin": "ast",
+      "id": "package_devdependencies",
+      "community": 2,
+      "norm_label": "devdependencies"
+    },
+    {
+      "label": "@tailwindcss/postcss",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L19",
+      "_origin": "ast",
+      "id": "package_devdependencies_tailwindcss_postcss",
+      "community": 2,
+      "norm_label": "@tailwindcss/postcss"
+    },
+    {
+      "label": "@types/node",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L20",
+      "_origin": "ast",
+      "id": "package_devdependencies_types_node",
+      "community": 2,
+      "norm_label": "@types/node"
+    },
+    {
+      "label": "@types/react",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L21",
+      "_origin": "ast",
+      "id": "package_devdependencies_types_react",
+      "community": 2,
+      "norm_label": "@types/react"
+    },
+    {
+      "label": "@types/react-dom",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L22",
+      "_origin": "ast",
+      "id": "package_devdependencies_types_react_dom",
+      "community": 2,
+      "norm_label": "@types/react-dom"
+    },
+    {
+      "label": "eslint",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L23",
+      "_origin": "ast",
+      "id": "package_devdependencies_eslint",
+      "community": 2,
+      "norm_label": "eslint"
+    },
+    {
+      "label": "eslint-config-next",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L24",
+      "_origin": "ast",
+      "id": "package_devdependencies_eslint_config_next",
+      "community": 2,
+      "norm_label": "eslint-config-next"
+    },
+    {
+      "label": "tailwindcss",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L25",
+      "_origin": "ast",
+      "id": "package_devdependencies_tailwindcss",
+      "community": 2,
+      "norm_label": "tailwindcss"
+    },
+    {
+      "label": "typescript",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L26",
+      "_origin": "ast",
+      "id": "package_devdependencies_typescript",
+      "community": 2,
+      "norm_label": "typescript"
+    },
+    {
+      "label": "compile_data.py",
+      "file_type": "code",
+      "source_file": "scraper/compile_data.py",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "scraper_compile_data",
+      "community": 5,
+      "norm_label": "compile_data.py"
+    },
+    {
+      "label": "compile_career_stats()",
+      "file_type": "code",
+      "source_file": "scraper/compile_data.py",
+      "source_location": "L3",
+      "_origin": "ast",
+      "id": "scraper_compile_data_compile_career_stats",
+      "community": 5,
+      "norm_label": "compile_career_stats()"
+    },
+    {
+      "label": "compile_trophies()",
+      "file_type": "code",
+      "source_file": "scraper/compile_data.py",
+      "source_location": "L219",
+      "_origin": "ast",
+      "id": "scraper_compile_data_compile_trophies",
+      "community": 5,
+      "norm_label": "compile_trophies()"
+    },
+    {
+      "label": "compile_clutch()",
+      "file_type": "code",
+      "source_file": "scraper/compile_data.py",
+      "source_location": "L340",
+      "_origin": "ast",
+      "id": "scraper_compile_data_compile_clutch",
+      "community": 5,
+      "norm_label": "compile_clutch()"
+    },
+    {
+      "label": "compile_awards()",
+      "file_type": "code",
+      "source_file": "scraper/compile_data.py",
+      "source_location": "L369",
+      "_origin": "ast",
+      "id": "scraper_compile_data_compile_awards",
+      "community": 5,
+      "norm_label": "compile_awards()"
+    },
+    {
+      "label": "config.py",
+      "file_type": "code",
+      "source_file": "scraper/config.py",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "scraper_config",
+      "community": 41,
+      "norm_label": "config.py"
+    },
+    {
+      "label": "scrape_all.py",
+      "file_type": "code",
+      "source_file": "scraper/scrape_all.py",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "scraper_scrape_all",
+      "community": 42,
+      "norm_label": "scrape_all.py"
+    },
+    {
+      "label": "scrape_fbref.py",
+      "file_type": "code",
+      "source_file": "scraper/scrape_fbref.py",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "scraper_scrape_fbref",
+      "community": 6,
+      "norm_label": "scrape_fbref.py"
+    },
+    {
+      "label": "fetch_player_page()",
+      "file_type": "code",
+      "source_file": "scraper/scrape_fbref.py",
+      "source_location": "L8",
+      "_origin": "ast",
+      "id": "scraper_scrape_fbref_fetch_player_page",
+      "community": 6,
+      "norm_label": "fetch_player_page()"
+    },
+    {
+      "label": "parse_competition_name()",
+      "file_type": "code",
+      "source_file": "scraper/scrape_fbref.py",
+      "source_location": "L18",
+      "_origin": "ast",
+      "id": "scraper_scrape_fbref_parse_competition_name",
+      "community": 6,
+      "norm_label": "parse_competition_name()"
+    },
+    {
+      "label": "parse_standard_stats()",
+      "file_type": "code",
+      "source_file": "scraper/scrape_fbref.py",
+      "source_location": "L25",
+      "_origin": "ast",
+      "id": "scraper_scrape_fbref_parse_standard_stats",
+      "community": 6,
+      "norm_label": "parse_standard_stats()"
+    },
+    {
+      "label": "scrape_all()",
+      "file_type": "code",
+      "source_file": "scraper/scrape_fbref.py",
+      "source_location": "L102",
+      "_origin": "ast",
+      "id": "scraper_scrape_fbref_scrape_all",
+      "community": 6,
+      "norm_label": "scrape_all()"
+    },
+    {
+      "label": "scrape_teammates.py",
+      "file_type": "code",
+      "source_file": "scraper/scrape_teammates.py",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "scraper_scrape_teammates",
+      "community": 7,
+      "norm_label": "scrape_teammates.py"
+    },
+    {
+      "label": "fetch_player_page()",
+      "file_type": "code",
+      "source_file": "scraper/scrape_teammates.py",
+      "source_location": "L8",
+      "_origin": "ast",
+      "id": "scraper_scrape_teammates_fetch_player_page",
+      "community": 7,
+      "norm_label": "fetch_player_page()"
+    },
+    {
+      "label": "find_squad_links()",
+      "file_type": "code",
+      "source_file": "scraper/scrape_teammates.py",
+      "source_location": "L18",
+      "_origin": "ast",
+      "id": "scraper_scrape_teammates_find_squad_links",
+      "community": 7,
+      "norm_label": "find_squad_links()"
+    },
+    {
+      "label": "fetch_squad_players()",
+      "file_type": "code",
+      "source_file": "scraper/scrape_teammates.py",
+      "source_location": "L27",
+      "_origin": "ast",
+      "id": "scraper_scrape_teammates_fetch_squad_players",
+      "community": 7,
+      "norm_label": "fetch_squad_players()"
+    },
+    {
+      "label": "scrape_teammates()",
+      "file_type": "code",
+      "source_file": "scraper/scrape_teammates.py",
+      "source_location": "L51",
+      "_origin": "ast",
+      "id": "scraper_scrape_teammates_scrape_teammates",
+      "community": 7,
+      "norm_label": "scrape_teammates()"
+    },
+    {
+      "label": "tsconfig.json",
+      "file_type": "code",
+      "source_file": "tsconfig.json",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "tsconfig",
+      "community": 9,
+      "norm_label": "tsconfig.json"
+    },
+    {
+      "label": "compilerOptions",
+      "file_type": "code",
+      "source_file": "tsconfig.json",
+      "source_location": "L2",
+      "_origin": "ast",
+      "id": "tsconfig_compileroptions",
+      "community": 0,
+      "norm_label": "compileroptions"
+    },
+    {
+      "label": "target",
+      "file_type": "code",
+      "source_file": "tsconfig.json",
+      "source_location": "L3",
+      "_origin": "ast",
+      "id": "tsconfig_compileroptions_target",
+      "community": 0,
+      "norm_label": "target"
+    },
+    {
+      "label": "lib",
+      "file_type": "code",
+      "source_file": "tsconfig.json",
+      "source_location": "L4",
+      "_origin": "ast",
+      "id": "tsconfig_compileroptions_lib",
+      "community": 0,
+      "norm_label": "lib"
+    },
+    {
+      "label": "allowJs",
+      "file_type": "code",
+      "source_file": "tsconfig.json",
+      "source_location": "L5",
+      "_origin": "ast",
+      "id": "tsconfig_compileroptions_allowjs",
+      "community": 0,
+      "norm_label": "allowjs"
+    },
+    {
+      "label": "skipLibCheck",
+      "file_type": "code",
+      "source_file": "tsconfig.json",
+      "source_location": "L6",
+      "_origin": "ast",
+      "id": "tsconfig_compileroptions_skiplibcheck",
+      "community": 0,
+      "norm_label": "skiplibcheck"
+    },
+    {
+      "label": "strict",
+      "file_type": "code",
+      "source_file": "tsconfig.json",
+      "source_location": "L7",
+      "_origin": "ast",
+      "id": "tsconfig_compileroptions_strict",
+      "community": 0,
+      "norm_label": "strict"
+    },
+    {
+      "label": "noEmit",
+      "file_type": "code",
+      "source_file": "tsconfig.json",
+      "source_location": "L8",
+      "_origin": "ast",
+      "id": "tsconfig_compileroptions_noemit",
+      "community": 0,
+      "norm_label": "noemit"
+    },
+    {
+      "label": "esModuleInterop",
+      "file_type": "code",
+      "source_file": "tsconfig.json",
+      "source_location": "L9",
+      "_origin": "ast",
+      "id": "tsconfig_compileroptions_esmoduleinterop",
+      "community": 0,
+      "norm_label": "esmoduleinterop"
+    },
+    {
+      "label": "module",
+      "file_type": "code",
+      "source_file": "tsconfig.json",
+      "source_location": "L10",
+      "_origin": "ast",
+      "id": "tsconfig_compileroptions_module",
+      "community": 0,
+      "norm_label": "module"
+    },
+    {
+      "label": "moduleResolution",
+      "file_type": "code",
+      "source_file": "tsconfig.json",
+      "source_location": "L11",
+      "_origin": "ast",
+      "id": "tsconfig_compileroptions_moduleresolution",
+      "community": 0,
+      "norm_label": "moduleresolution"
+    },
+    {
+      "label": "resolveJsonModule",
+      "file_type": "code",
+      "source_file": "tsconfig.json",
+      "source_location": "L12",
+      "_origin": "ast",
+      "id": "tsconfig_compileroptions_resolvejsonmodule",
+      "community": 0,
+      "norm_label": "resolvejsonmodule"
+    },
+    {
+      "label": "isolatedModules",
+      "file_type": "code",
+      "source_file": "tsconfig.json",
+      "source_location": "L13",
+      "_origin": "ast",
+      "id": "tsconfig_compileroptions_isolatedmodules",
+      "community": 0,
+      "norm_label": "isolatedmodules"
+    },
+    {
+      "label": "jsx",
+      "file_type": "code",
+      "source_file": "tsconfig.json",
+      "source_location": "L14",
+      "_origin": "ast",
+      "id": "tsconfig_compileroptions_jsx",
+      "community": 0,
+      "norm_label": "jsx"
+    },
+    {
+      "label": "incremental",
+      "file_type": "code",
+      "source_file": "tsconfig.json",
+      "source_location": "L15",
+      "_origin": "ast",
+      "id": "tsconfig_compileroptions_incremental",
+      "community": 0,
+      "norm_label": "incremental"
+    },
+    {
+      "label": "plugins",
+      "file_type": "code",
+      "source_file": "tsconfig.json",
+      "source_location": "L16",
+      "_origin": "ast",
+      "id": "tsconfig_compileroptions_plugins",
+      "community": 0,
+      "norm_label": "plugins"
+    },
+    {
+      "label": "paths",
+      "file_type": "code",
+      "source_file": "tsconfig.json",
+      "source_location": "L21",
+      "_origin": "ast",
+      "id": "tsconfig_compileroptions_paths",
+      "community": 0,
+      "norm_label": "paths"
+    },
+    {
+      "label": "@/*",
+      "file_type": "code",
+      "source_file": "tsconfig.json",
+      "source_location": "L22",
+      "_origin": "ast",
+      "id": "tsconfig_paths",
+      "community": 0,
+      "norm_label": "@/*"
+    },
+    {
+      "label": "include",
+      "file_type": "code",
+      "source_file": "tsconfig.json",
+      "source_location": "L25",
+      "_origin": "ast",
+      "id": "tsconfig_include",
+      "community": 9,
+      "norm_label": "include"
+    },
+    {
+      "label": "exclude",
+      "file_type": "code",
+      "source_file": "tsconfig.json",
+      "source_location": "L33",
+      "_origin": "ast",
+      "id": "tsconfig_exclude",
+      "community": 9,
+      "norm_label": "exclude"
+    },
+    {
+      "label": "AdvancedPage",
+      "file_type": "code",
+      "source_file": "src/app/advanced/page.tsx",
+      "source_location": "L4",
+      "_origin": "ast",
+      "id": "advanced_page_advancedpage",
+      "community": 10,
+      "norm_label": "advancedpage"
+    },
+    {
+      "label": "ClubCareerPage",
+      "file_type": "code",
+      "source_file": "src/app/club-career/page.tsx",
+      "source_location": "L4",
+      "_origin": "ast",
+      "id": "club_career_page_clubcareerpage",
+      "community": 14,
+      "norm_label": "clubcareerpage"
+    },
+    {
+      "label": "ClutchPage",
+      "file_type": "code",
+      "source_file": "src/app/clutch/page.tsx",
+      "source_location": "L4",
+      "_origin": "ast",
+      "id": "clutch_page_clutchpage",
+      "community": 15,
+      "norm_label": "clutchpage"
+    },
+    {
+      "label": "UCLFinalClient",
+      "file_type": "code",
+      "source_file": "src/app/clutch/ucl-final/UCLFinalClient.tsx",
+      "source_location": "L43",
+      "_origin": "ast",
+      "id": "ucl_final_uclfinalclient_uclfinalclient",
+      "community": 46,
+      "norm_label": "uclfinalclient"
+    },
+    {
+      "label": "UCLFinalPage",
+      "file_type": "code",
+      "source_file": "src/app/clutch/ucl-final/page.tsx",
+      "source_location": "L4",
+      "_origin": "ast",
+      "id": "ucl_final_page_uclfinalpage",
+      "community": 45,
+      "norm_label": "uclfinalpage"
+    },
+    {
+      "label": "GoalsPage",
+      "file_type": "code",
+      "source_file": "src/app/goals/page.tsx",
+      "source_location": "L4",
+      "_origin": "ast",
+      "id": "goals_page_goalspage",
+      "community": 18,
+      "norm_label": "goalspage"
+    },
+    {
+      "label": "HeatMapPage",
+      "file_type": "code",
+      "source_file": "src/app/heat-map/page.tsx",
+      "source_location": "L4",
+      "_origin": "ast",
+      "id": "heat_map_page_heatmappage",
+      "community": 19,
+      "norm_label": "heatmappage"
+    },
+    {
+      "label": "InternationalPage",
+      "file_type": "code",
+      "source_file": "src/app/international/page.tsx",
+      "source_location": "L4",
+      "_origin": "ast",
+      "id": "international_page_internationalpage",
+      "community": 20,
+      "norm_label": "internationalpage"
+    },
+    {
+      "label": "RootLayout",
+      "file_type": "code",
+      "source_file": "src/app/layout.tsx",
+      "source_location": "L9",
+      "_origin": "ast",
+      "id": "app_layout_rootlayout",
+      "community": 11,
+      "norm_label": "rootlayout"
+    },
+    {
+      "label": "HomePage",
+      "file_type": "code",
+      "source_file": "src/app/page.tsx",
+      "source_location": "L4",
+      "_origin": "ast",
+      "id": "app_page_homepage",
+      "community": 12,
+      "norm_label": "homepage"
+    },
+    {
+      "label": "RecordsClient",
+      "file_type": "code",
+      "source_file": "src/app/records/RecordsClient.tsx",
+      "source_location": "L35",
+      "_origin": "ast",
+      "id": "records_recordsclient_recordsclient",
+      "community": 40,
+      "norm_label": "recordsclient"
+    },
+    {
+      "label": "RecordsPage",
+      "file_type": "code",
+      "source_file": "src/app/records/page.tsx",
+      "source_location": "L4",
+      "_origin": "ast",
+      "id": "records_page_recordspage",
+      "community": 39,
+      "norm_label": "recordspage"
+    },
+    {
+      "label": "TimeMachinePage",
+      "file_type": "code",
+      "source_file": "src/app/time-machine/page.tsx",
+      "source_location": "L4",
+      "_origin": "ast",
+      "id": "time_machine_page_timemachinepage",
+      "community": 43,
+      "norm_label": "timemachinepage"
+    },
+    {
+      "label": "TrophiesPage",
+      "file_type": "code",
+      "source_file": "src/app/trophies/page.tsx",
+      "source_location": "L4",
+      "_origin": "ast",
+      "id": "trophies_page_trophiespage",
+      "community": 44,
+      "norm_label": "trophiespage"
+    },
+    {
+      "label": "filterSeasonStats",
+      "file_type": "code",
+      "source_file": "src/lib/filters.ts",
+      "source_location": "L3",
+      "_origin": "ast",
+      "id": "lib_filters_filterseasonstats",
+      "community": 23,
+      "norm_label": "filterseasonstats"
+    },
+    {
+      "label": "aggregateStats",
+      "file_type": "code",
+      "source_file": "src/lib/filters.ts",
+      "source_location": "L45",
+      "_origin": "ast",
+      "id": "lib_filters_aggregatestats",
+      "community": 21,
+      "norm_label": "aggregatestats"
+    },
+    {
+      "label": "goalsPerSeason",
+      "file_type": "code",
+      "source_file": "src/lib/filters.ts",
+      "source_location": "L90",
+      "_origin": "ast",
+      "id": "lib_filters_goalsperseason",
+      "community": 24,
+      "norm_label": "goalsperseason"
+    },
+    {
+      "label": "competitionBreakdown",
+      "file_type": "code",
+      "source_file": "src/lib/filters.ts",
+      "source_location": "L100",
+      "_origin": "ast",
+      "id": "lib_filters_competitionbreakdown",
+      "community": 22,
+      "norm_label": "competitionbreakdown"
+    },
+    {
+      "label": "SeasonStats",
+      "file_type": "code",
+      "source_file": "src/lib/types.ts",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "lib_types_seasonstats",
+      "community": 32,
+      "norm_label": "seasonstats"
+    },
+    {
+      "label": "CareerStats",
+      "file_type": "code",
+      "source_file": "src/lib/types.ts",
+      "source_location": "L15",
+      "_origin": "ast",
+      "id": "lib_types_careerstats",
+      "community": 27,
+      "norm_label": "careerstats"
+    },
+    {
+      "label": "GoalFilterState",
+      "file_type": "code",
+      "source_file": "src/lib/types.ts",
+      "source_location": "L20",
+      "_origin": "ast",
+      "id": "lib_types_goalfilterstate",
+      "community": 29,
+      "norm_label": "goalfilterstate"
+    },
+    {
+      "label": "Trophy",
+      "file_type": "code",
+      "source_file": "src/lib/types.ts",
+      "source_location": "L28",
+      "_origin": "ast",
+      "id": "lib_types_trophy",
+      "community": 36,
+      "norm_label": "trophy"
+    },
+    {
+      "label": "PlayerTrophies",
+      "file_type": "code",
+      "source_file": "src/lib/types.ts",
+      "source_location": "L35",
+      "_origin": "ast",
+      "id": "lib_types_playertrophies",
+      "community": 31,
+      "norm_label": "playertrophies"
+    },
+    {
+      "label": "Teammate",
+      "file_type": "code",
+      "source_file": "src/lib/types.ts",
+      "source_location": "L40",
+      "_origin": "ast",
+      "id": "lib_types_teammate",
+      "community": 33,
+      "norm_label": "teammate"
+    },
+    {
+      "label": "TeammateData",
+      "file_type": "code",
+      "source_file": "src/lib/types.ts",
+      "source_location": "L47",
+      "_origin": "ast",
+      "id": "lib_types_teammatedata",
+      "community": 34,
+      "norm_label": "teammatedata"
+    },
+    {
+      "label": "AssistPair",
+      "file_type": "code",
+      "source_file": "src/lib/types.ts",
+      "source_location": "L53",
+      "_origin": "ast",
+      "id": "lib_types_assistpair",
+      "community": 25,
+      "norm_label": "assistpair"
+    },
+    {
+      "label": "ClutchStats",
+      "file_type": "code",
+      "source_file": "src/lib/types.ts",
+      "source_location": "L59",
+      "_origin": "ast",
+      "id": "lib_types_clutchstats",
+      "community": 28,
+      "norm_label": "clutchstats"
+    },
+    {
+      "label": "Award",
+      "file_type": "code",
+      "source_file": "src/lib/types.ts",
+      "source_location": "L86",
+      "_origin": "ast",
+      "id": "lib_types_award",
+      "community": 26,
+      "norm_label": "award"
+    },
+    {
+      "label": "GoatCategory",
+      "file_type": "code",
+      "source_file": "src/lib/types.ts",
+      "source_location": "L92",
+      "_origin": "ast",
+      "id": "lib_types_goatcategory",
+      "community": 30,
+      "norm_label": "goatcategory"
+    },
+    {
+      "label": "TimelineEvent",
+      "file_type": "code",
+      "source_file": "src/lib/types.ts",
+      "source_location": "L101",
+      "_origin": "ast",
+      "id": "lib_types_timelineevent",
+      "community": 35,
+      "norm_label": "timelineevent"
+    },
+    {
+      "type": "concept",
+      "label": "Next.js Project",
+      "properties": {
+        "source_file": "README.md"
+      },
+      "file_type": "concept",
+      "id": "nextjs_project",
+      "community": 38,
+      "norm_label": "next.js project"
+    },
+    {
+      "type": "concept",
+      "label": "create-next-app",
+      "properties": {
+        "source_file": "README.md"
+      },
+      "file_type": "concept",
+      "id": "create_next_app",
+      "community": 16,
+      "norm_label": "create-next-app"
+    },
+    {
+      "type": "file",
+      "label": "app/page.tsx",
+      "properties": {
+        "source_file": "README.md"
+      },
+      "file_type": "concept",
+      "id": "app_page_tsx",
+      "community": 13,
+      "norm_label": "app/page.tsx"
+    },
+    {
+      "type": "concept",
+      "label": "Geist Font",
+      "properties": {
+        "source_file": "README.md"
+      },
+      "file_type": "concept",
+      "id": "geist_font",
+      "community": 17,
+      "norm_label": "geist font"
+    },
+    {
+      "type": "concept",
+      "label": "next/font",
+      "properties": {
+        "source_file": "README.md"
+      },
+      "file_type": "concept",
+      "id": "next_font",
+      "community": 37,
+      "norm_label": "next/font"
+    },
+    {
+      "type": "concept",
+      "label": "Vercel Platform",
+      "properties": {
+        "source_file": "README.md"
+      },
+      "file_type": "concept",
+      "id": "vercel_platform",
+      "community": 47,
+      "norm_label": "vercel platform"
+    },
+    {
+      "type": "file",
+      "label": "AGENTS.md",
+      "properties": {
+        "source_file": "AGENTS.md"
+      },
+      "file_type": "concept",
+      "id": "agents_md",
+      "community": 8,
+      "norm_label": "agents.md"
+    },
+    {
+      "type": "concept",
+      "label": "Next.js Agent Rules",
+      "properties": {
+        "source_file": "AGENTS.md"
+      },
+      "file_type": "concept",
+      "id": "nextjs_agent_rules",
+      "community": 8,
+      "norm_label": "next.js agent rules"
+    },
+    {
+      "type": "concept",
+      "label": "Breaking Changes",
+      "properties": {
+        "source_file": "AGENTS.md"
+      },
+      "file_type": "concept",
+      "id": "nextjs_breaking_changes",
+      "community": 8,
+      "norm_label": "breaking changes"
+    },
+    {
+      "type": "file",
+      "label": "scraper/requirements.txt",
+      "properties": {
+        "source_file": "scraper/requirements.txt"
+      },
+      "file_type": "concept",
+      "id": "scraper_requirements",
+      "community": 4,
+      "norm_label": "scraper/requirements.txt"
+    },
+    {
+      "type": "module",
+      "label": "requests",
+      "properties": {
+        "source_file": "scraper/requirements.txt"
+      },
+      "file_type": "concept",
+      "id": "requests_lib",
+      "community": 4,
+      "norm_label": "requests"
+    },
+    {
+      "type": "module",
+      "label": "beautifulsoup4",
+      "properties": {
+        "source_file": "scraper/requirements.txt"
+      },
+      "file_type": "concept",
+      "id": "beautifulsoup4_lib",
+      "community": 4,
+      "norm_label": "beautifulsoup4"
+    },
+    {
+      "type": "module",
+      "label": "lxml",
+      "properties": {
+        "source_file": "scraper/requirements.txt"
+      },
+      "file_type": "concept",
+      "id": "lxml_lib",
+      "community": 4,
+      "norm_label": "lxml"
+    },
+    {
+      "type": "module",
+      "label": "pandas",
+      "properties": {
+        "source_file": "scraper/requirements.txt"
+      },
+      "file_type": "concept",
+      "id": "pandas_lib",
+      "community": 4,
+      "norm_label": "pandas"
+    }
+  ],
+  "links": [
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L11",
+      "weight": 1.0,
+      "source": "package",
+      "target": "package_dependencies",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L18",
+      "weight": 1.0,
+      "source": "package",
+      "target": "package_devdependencies",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "package",
+      "target": "package_name",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "package",
+      "target": "package_private",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "package",
+      "target": "package_scripts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "package",
+      "target": "package_version",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "package_scripts",
+      "target": "package_scripts_build",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "package_scripts",
+      "target": "package_scripts_dev",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "package_scripts",
+      "target": "package_scripts_lint",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "package_scripts",
+      "target": "package_scripts_start",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "package_dependencies",
+      "target": "package_dependencies_framer_motion",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L13",
+      "weight": 1.0,
+      "source": "package_dependencies",
+      "target": "package_dependencies_next",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L14",
+      "weight": 1.0,
+      "source": "package_dependencies",
+      "target": "package_dependencies_react",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L15",
+      "weight": 1.0,
+      "source": "package_dependencies",
+      "target": "package_dependencies_react_dom",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L16",
+      "weight": 1.0,
+      "source": "package_dependencies",
+      "target": "package_dependencies_recharts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L23",
+      "weight": 1.0,
+      "source": "package_devdependencies",
+      "target": "package_devdependencies_eslint",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L24",
+      "weight": 1.0,
+      "source": "package_devdependencies",
+      "target": "package_devdependencies_eslint_config_next",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L25",
+      "weight": 1.0,
+      "source": "package_devdependencies",
+      "target": "package_devdependencies_tailwindcss",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L19",
+      "weight": 1.0,
+      "source": "package_devdependencies",
+      "target": "package_devdependencies_tailwindcss_postcss",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L20",
+      "weight": 1.0,
+      "source": "package_devdependencies",
+      "target": "package_devdependencies_types_node",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L21",
+      "weight": 1.0,
+      "source": "package_devdependencies",
+      "target": "package_devdependencies_types_react",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L22",
+      "weight": 1.0,
+      "source": "package_devdependencies",
+      "target": "package_devdependencies_types_react_dom",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L26",
+      "weight": 1.0,
+      "source": "package_devdependencies",
+      "target": "package_devdependencies_typescript",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "scraper/compile_data.py",
+      "source_location": "L369",
+      "weight": 1.0,
+      "source": "scraper_compile_data",
+      "target": "scraper_compile_data_compile_awards",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "scraper/compile_data.py",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "scraper_compile_data",
+      "target": "scraper_compile_data_compile_career_stats",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "scraper/compile_data.py",
+      "source_location": "L340",
+      "weight": 1.0,
+      "source": "scraper_compile_data",
+      "target": "scraper_compile_data_compile_clutch",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "scraper/compile_data.py",
+      "source_location": "L219",
+      "weight": 1.0,
+      "source": "scraper_compile_data",
+      "target": "scraper_compile_data_compile_trophies",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "scraper/scrape_fbref.py",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "scraper_scrape_fbref",
+      "target": "scraper_scrape_fbref_fetch_player_page",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "scraper/scrape_fbref.py",
+      "source_location": "L18",
+      "weight": 1.0,
+      "source": "scraper_scrape_fbref",
+      "target": "scraper_scrape_fbref_parse_competition_name",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "scraper/scrape_fbref.py",
+      "source_location": "L25",
+      "weight": 1.0,
+      "source": "scraper_scrape_fbref",
+      "target": "scraper_scrape_fbref_parse_standard_stats",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "scraper/scrape_fbref.py",
+      "source_location": "L102",
+      "weight": 1.0,
+      "source": "scraper_scrape_fbref",
+      "target": "scraper_scrape_fbref_scrape_all",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "scraper/scrape_fbref.py",
+      "source_location": "L109",
+      "weight": 1.0,
+      "source": "scraper_scrape_fbref_scrape_all",
+      "target": "scraper_scrape_fbref_fetch_player_page",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "scraper/scrape_fbref.py",
+      "source_location": "L110",
+      "weight": 1.0,
+      "source": "scraper_scrape_fbref_scrape_all",
+      "target": "scraper_scrape_fbref_parse_standard_stats",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "scraper/scrape_teammates.py",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "scraper_scrape_teammates",
+      "target": "scraper_scrape_teammates_fetch_player_page",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "scraper/scrape_teammates.py",
+      "source_location": "L27",
+      "weight": 1.0,
+      "source": "scraper_scrape_teammates",
+      "target": "scraper_scrape_teammates_fetch_squad_players",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "scraper/scrape_teammates.py",
+      "source_location": "L18",
+      "weight": 1.0,
+      "source": "scraper_scrape_teammates",
+      "target": "scraper_scrape_teammates_find_squad_links",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "scraper/scrape_teammates.py",
+      "source_location": "L51",
+      "weight": 1.0,
+      "source": "scraper_scrape_teammates",
+      "target": "scraper_scrape_teammates_scrape_teammates",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "scraper/scrape_teammates.py",
+      "source_location": "L60",
+      "weight": 1.0,
+      "source": "scraper_scrape_teammates_scrape_teammates",
+      "target": "scraper_scrape_teammates_fetch_player_page",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "scraper/scrape_teammates.py",
+      "source_location": "L61",
+      "weight": 1.0,
+      "source": "scraper_scrape_teammates_scrape_teammates",
+      "target": "scraper_scrape_teammates_find_squad_links",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "scraper/scrape_teammates.py",
+      "source_location": "L66",
+      "weight": 1.0,
+      "source": "scraper_scrape_teammates_scrape_teammates",
+      "target": "scraper_scrape_teammates_fetch_squad_players",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tsconfig.json",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "tsconfig",
+      "target": "tsconfig_compileroptions",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tsconfig.json",
+      "source_location": "L33",
+      "weight": 1.0,
+      "source": "tsconfig",
+      "target": "tsconfig_exclude",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tsconfig.json",
+      "source_location": "L25",
+      "weight": 1.0,
+      "source": "tsconfig",
+      "target": "tsconfig_include",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tsconfig.json",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "tsconfig_compileroptions",
+      "target": "tsconfig_compileroptions_allowjs",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tsconfig.json",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "tsconfig_compileroptions",
+      "target": "tsconfig_compileroptions_esmoduleinterop",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tsconfig.json",
+      "source_location": "L15",
+      "weight": 1.0,
+      "source": "tsconfig_compileroptions",
+      "target": "tsconfig_compileroptions_incremental",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tsconfig.json",
+      "source_location": "L13",
+      "weight": 1.0,
+      "source": "tsconfig_compileroptions",
+      "target": "tsconfig_compileroptions_isolatedmodules",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tsconfig.json",
+      "source_location": "L14",
+      "weight": 1.0,
+      "source": "tsconfig_compileroptions",
+      "target": "tsconfig_compileroptions_jsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tsconfig.json",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "tsconfig_compileroptions",
+      "target": "tsconfig_compileroptions_lib",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tsconfig.json",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "tsconfig_compileroptions",
+      "target": "tsconfig_compileroptions_module",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tsconfig.json",
+      "source_location": "L11",
+      "weight": 1.0,
+      "source": "tsconfig_compileroptions",
+      "target": "tsconfig_compileroptions_moduleresolution",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tsconfig.json",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "tsconfig_compileroptions",
+      "target": "tsconfig_compileroptions_noemit",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tsconfig.json",
+      "source_location": "L21",
+      "weight": 1.0,
+      "source": "tsconfig_compileroptions",
+      "target": "tsconfig_compileroptions_paths",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tsconfig.json",
+      "source_location": "L16",
+      "weight": 1.0,
+      "source": "tsconfig_compileroptions",
+      "target": "tsconfig_compileroptions_plugins",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tsconfig.json",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "tsconfig_compileroptions",
+      "target": "tsconfig_compileroptions_resolvejsonmodule",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tsconfig.json",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "tsconfig_compileroptions",
+      "target": "tsconfig_compileroptions_skiplibcheck",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tsconfig.json",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "tsconfig_compileroptions",
+      "target": "tsconfig_compileroptions_strict",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tsconfig.json",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "tsconfig_compileroptions",
+      "target": "tsconfig_compileroptions_target",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tsconfig.json",
+      "source_location": "L22",
+      "weight": 1.0,
+      "source": "tsconfig_compileroptions_paths",
+      "target": "tsconfig_paths",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "properties": {},
+      "confidence": "EXTRACTED",
+      "source_file": "",
+      "source": "agents_md",
+      "target": "nextjs_agent_rules",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "properties": {},
+      "confidence": "EXTRACTED",
+      "source_file": "",
+      "source": "agents_md",
+      "target": "nextjs_breaking_changes",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "properties": {},
+      "confidence": "EXTRACTED",
+      "source_file": "",
+      "source": "scraper_requirements",
+      "target": "beautifulsoup4_lib",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "properties": {},
+      "confidence": "EXTRACTED",
+      "source_file": "",
+      "source": "scraper_requirements",
+      "target": "lxml_lib",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "properties": {},
+      "confidence": "EXTRACTED",
+      "source_file": "",
+      "source": "scraper_requirements",
+      "target": "pandas_lib",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "properties": {},
+      "confidence": "EXTRACTED",
+      "source_file": "",
+      "source": "scraper_requirements",
+      "target": "requests_lib",
+      "confidence_score": 1.0
+    }
+  ],
+  "hyperedges": []
+}

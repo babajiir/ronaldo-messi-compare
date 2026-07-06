@@ -1,0 +1,262 @@
+{
+  "eslint.config.mjs": {
+    "mtime": 1782293505.7012916,
+    "ast_hash": "dfa1f5f6a7037bf39dc510f30b180002",
+    "semantic_hash": ""
+  },
+  "next.config.ts": {
+    "mtime": 1782293506.0388362,
+    "ast_hash": "9b77af189a21a7a64e4bd7a426f64176",
+    "semantic_hash": ""
+  },
+  "package.json": {
+    "mtime": 1782472240.3877394,
+    "ast_hash": "43a84cdf788d2b1d82f5d440eb7ada2c",
+    "semantic_hash": ""
+  },
+  "postcss.config.mjs": {
+    "mtime": 1782293505.806923,
+    "ast_hash": "239f3ebf717465dc636818a1a619398d",
+    "semantic_hash": ""
+  },
+  "scraper/compile_data.py": {
+    "mtime": 1782460605.4442167,
+    "ast_hash": "cc1b94dbabaa2a42e510859f76372127",
+    "semantic_hash": ""
+  },
+  "scraper/config.py": {
+    "mtime": 1782460243.1473627,
+    "ast_hash": "0fc39698b8bcd1bdb871643ff7855068",
+    "semantic_hash": ""
+  },
+  "scraper/scrape_all.py": {
+    "mtime": 1782460140.5258546,
+    "ast_hash": "659bf787b2defc6b6da7a43e3d4a6d3a",
+    "semantic_hash": ""
+  },
+  "scraper/scrape_fbref.py": {
+    "mtime": 1782460389.3070424,
+    "ast_hash": "eac5f10e46ff7460d2b1e43588238636",
+    "semantic_hash": ""
+  },
+  "scraper/scrape_teammates.py": {
+    "mtime": 1782460114.5828164,
+    "ast_hash": "ed487ef22bba90fc6429b9ffdf7d3aa7",
+    "semantic_hash": ""
+  },
+  "src/app/HomeClient.tsx": {
+    "mtime": 1782497890.046293,
+    "ast_hash": "1f39cdd3faa210f977c2522656d4c5aa",
+    "semantic_hash": ""
+  },
+  "src/app/advanced/AdvancedClient.tsx": {
+    "mtime": 1782553417.82252,
+    "ast_hash": "819809321459bbb869c913cd41920147",
+    "semantic_hash": ""
+  },
+  "src/app/advanced/page.tsx": {
+    "mtime": 1782471935.489331,
+    "ast_hash": "a1e1a745f3033ac5faa4fc5fa0765ea7",
+    "semantic_hash": ""
+  },
+  "src/app/club-career/ClubCareerClient.tsx": {
+    "mtime": 1782498840.5891347,
+    "ast_hash": "44796ccfee9a5a77fc20f1b6277bfe2a",
+    "semantic_hash": ""
+  },
+  "src/app/club-career/page.tsx": {
+    "mtime": 1782471956.77099,
+    "ast_hash": "a1c0fb34fb91b8417e0cf9a8be655000",
+    "semantic_hash": ""
+  },
+  "src/app/clutch/ClutchClient.tsx": {
+    "mtime": 1782547756.6712868,
+    "ast_hash": "4c2d4ce116036808bc5a8189c8a2d810",
+    "semantic_hash": ""
+  },
+  "src/app/clutch/page.tsx": {
+    "mtime": 1782472139.8560798,
+    "ast_hash": "bd8fa03bf82bb697c0a2c4198e79ed34",
+    "semantic_hash": ""
+  },
+  "src/app/clutch/ucl-final/UCLFinalClient.tsx": {
+    "mtime": 1782549833.565684,
+    "ast_hash": "2aa9a6511dac162e0a67309257b8cf9c",
+    "semantic_hash": ""
+  },
+  "src/app/clutch/ucl-final/page.tsx": {
+    "mtime": 1782547562.9719195,
+    "ast_hash": "97e74baee123598acf66b2f751065915",
+    "semantic_hash": ""
+  },
+  "src/app/goals/GoalsClient.tsx": {
+    "mtime": 1782550003.9483829,
+    "ast_hash": "01a4aa5ee345df14a4671f0c8685f3fe",
+    "semantic_hash": ""
+  },
+  "src/app/goals/page.tsx": {
+    "mtime": 1782471902.4775276,
+    "ast_hash": "c32ff5385fd740b8852b028195d5fb62",
+    "semantic_hash": ""
+  },
+  "src/app/heat-map/HeatMapClient.tsx": {
+    "mtime": 1782549923.7644105,
+    "ast_hash": "fefa4771a2b7724901009605de09083a",
+    "semantic_hash": ""
+  },
+  "src/app/heat-map/page.tsx": {
+    "mtime": 1782472060.5060046,
+    "ast_hash": "7c8025000c9e40b7cb0fbbde35c4807b",
+    "semantic_hash": ""
+  },
+  "src/app/international/InternationalClient.tsx": {
+    "mtime": 1782473251.4310365,
+    "ast_hash": "db4fbcddf8f8cec33fda8c8769a23d77",
+    "semantic_hash": ""
+  },
+  "src/app/international/page.tsx": {
+    "mtime": 1782471975.2574327,
+    "ast_hash": "86ee1ba7b19dd5ff24db693ecc1097e4",
+    "semantic_hash": ""
+  },
+  "src/app/layout.tsx": {
+    "mtime": 1782471830.1244473,
+    "ast_hash": "2a870c56b241194b32dd9ebd00683eb4",
+    "semantic_hash": ""
+  },
+  "src/app/page.tsx": {
+    "mtime": 1782471880.909102,
+    "ast_hash": "7ee26739ca2fed52088e39d318bd481a",
+    "semantic_hash": ""
+  },
+  "src/app/records/RecordsClient.tsx": {
+    "mtime": 1782473236.4406576,
+    "ast_hash": "8185c4f1a158faf346ba203bca70d6aa",
+    "semantic_hash": ""
+  },
+  "src/app/records/page.tsx": {
+    "mtime": 1782471995.9871187,
+    "ast_hash": "275dd484e9d95b30776896fadf69b082",
+    "semantic_hash": ""
+  },
+  "src/app/time-machine/TimeMachineClient.tsx": {
+    "mtime": 1782497832.284544,
+    "ast_hash": "0fddb1bf33da4805f4f03fa1d72a68a2",
+    "semantic_hash": ""
+  },
+  "src/app/time-machine/page.tsx": {
+    "mtime": 1782472012.718716,
+    "ast_hash": "5d3fc874b0f0d5b8c8d71c0cdc5ea45c",
+    "semantic_hash": ""
+  },
+  "src/app/trophies/TrophiesClient.tsx": {
+    "mtime": 1782497797.0404544,
+    "ast_hash": "4bba7b5368cc90fa30d5c1bbf462f483",
+    "semantic_hash": ""
+  },
+  "src/app/trophies/page.tsx": {
+    "mtime": 1782472116.2552097,
+    "ast_hash": "1d6489a073f2abd8054dc73e0530bb33",
+    "semantic_hash": ""
+  },
+  "src/components/ComparisonCard.tsx": {
+    "mtime": 1782460890.0939245,
+    "ast_hash": "04c6d2702c3fc1f46dab6c1ee1886e8b",
+    "semantic_hash": ""
+  },
+  "src/components/DetailedStatsModal.tsx": {
+    "mtime": 1782497867.6737611,
+    "ast_hash": "1e20a21368ddb1ef954f6ce34579b207",
+    "semantic_hash": ""
+  },
+  "src/components/Navbar.tsx": {
+    "mtime": 1782549777.0932686,
+    "ast_hash": "4e42e8a9e5bd3a3ed70244ab2c07ba27",
+    "semantic_hash": ""
+  },
+  "src/data/awards.json": {
+    "mtime": 1782460633.624668,
+    "ast_hash": "6c47a46ed6e70332e0027931204bfaf5",
+    "semantic_hash": ""
+  },
+  "src/data/clutch.json": {
+    "mtime": 1782460633.6236713,
+    "ast_hash": "6cac682cd58332e500d51c10da825448",
+    "semantic_hash": ""
+  },
+  "src/data/goals.json": {
+    "mtime": 1782460633.61867,
+    "ast_hash": "2e3307fd7a8c5bbb5a8bb1792b88ff7d",
+    "semantic_hash": ""
+  },
+  "src/data/teammates.json": {
+    "mtime": 1782460032.95984,
+    "ast_hash": "b3f74cb314f381b7ae79f5d1faf1340a",
+    "semantic_hash": ""
+  },
+  "src/data/trophies.json": {
+    "mtime": 1782460633.6226678,
+    "ast_hash": "d89f99944f2df6466d56166e98baaa41",
+    "semantic_hash": ""
+  },
+  "src/lib/filters.ts": {
+    "mtime": 1782459964.625837,
+    "ast_hash": "9508f4b1989c472401171fb37a188201",
+    "semantic_hash": ""
+  },
+  "src/lib/types.ts": {
+    "mtime": 1782461325.6888556,
+    "ast_hash": "3430967dcbd4c423b2ccb2588fefbd79",
+    "semantic_hash": ""
+  },
+  "tsconfig.json": {
+    "mtime": 1782459692.5090594,
+    "ast_hash": "ee17fd1c97c735e9f3564e3f5251f125",
+    "semantic_hash": ""
+  },
+  "AGENTS.md": {
+    "mtime": 1782459790.3645222,
+    "ast_hash": "9e09241799026ac05be315a2f0b50055",
+    "semantic_hash": ""
+  },
+  "CLAUDE.md": {
+    "mtime": 1782459790.3645222,
+    "ast_hash": "5c27369b226fcf2be8a6cfe52224e767",
+    "semantic_hash": ""
+  },
+  "README.md": {
+    "mtime": 1782293505.6370084,
+    "ast_hash": "f15aaa42d5d299d091b1171097ea56ad",
+    "semantic_hash": ""
+  },
+  "scraper/requirements.txt": {
+    "mtime": 1782460036.2520728,
+    "ast_hash": "91d9adbe4986649815bd3107418e75ed",
+    "semantic_hash": ""
+  },
+  "public/file.svg": {
+    "mtime": 1782293505.8333237,
+    "ast_hash": "d09f95206c3fa0bb9bd9fefabfd0ea71",
+    "semantic_hash": ""
+  },
+  "public/globe.svg": {
+    "mtime": 1782293505.8678312,
+    "ast_hash": "2aaafa6a49b6563925fe440891e32717",
+    "semantic_hash": ""
+  },
+  "public/next.svg": {
+    "mtime": 1782293505.8982258,
+    "ast_hash": "8e061864f388b47f33a1c3780831193e",
+    "semantic_hash": ""
+  },
+  "public/vercel.svg": {
+    "mtime": 1782293505.9241018,
+    "ast_hash": "c0af2f507b369b085b35ef4bbe3bcf1e",
+    "semantic_hash": ""
+  },
+  "public/window.svg": {
+    "mtime": 1782293505.963076,
+    "ast_hash": "a2760511c65806022ad20adf74370ff3",
+    "semantic_hash": ""
+  }
+}

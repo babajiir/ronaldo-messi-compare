@@ -1,0 +1,26 @@
+{
+  "lionel_messi": {
+    "knockout_goals": 55,
+    "knockout_assists": 30,
+    "final_goals": 5,
+    "final_assists": 4,
+    "late_goals": 48,
+    "ucl_knockout_goals": 28,
+    "el_clasico_goals": 26,
+    "el_clasico_assists": 14,
+    "el_clasico_wins": 19,
+    "el_clasico_matches": 45
+  },
+  "cristiano_ronaldo": {
+    "knockout_goals": 67,
+    "knockout_assists": 18,
+    "final_goals": 4,
+    "final_assists": 2,
+    "late_goals": 42,
+    "ucl_knockout_goals": 35,
+    "el_clasico_goals": 18,
+    "el_clasico_assists": 3,
+    "el_clasico_wins": 10,
+    "el_clasico_matches": 30
+  }
+}

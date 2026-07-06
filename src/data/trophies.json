@@ -1,0 +1,678 @@
+{
+  "lionel_messi": [
+    {
+      "competition": "La Liga",
+      "year": 2005,
+      "count": 1,
+      "category": "club"
+    },
+    {
+      "competition": "La Liga",
+      "year": 2006,
+      "count": 1,
+      "category": "club"
+    },
+    {
+      "competition": "La Liga",
+      "year": 2009,
+      "count": 1,
+      "category": "club"
+    },
+    {
+      "competition": "La Liga",
+      "year": 2010,
+      "count": 1,
+      "category": "club"
+    },
+    {
+      "competition": "La Liga",
+      "year": 2011,
+      "count": 1,
+      "category": "club"
+    },
+    {
+      "competition": "La Liga",
+      "year": 2013,
+      "count": 1,
+      "category": "club"
+    },
+    {
+      "competition": "La Liga",
+      "year": 2015,
+      "count": 1,
+      "category": "club"
+    },
+    {
+      "competition": "La Liga",
+      "year": 2016,
+      "count": 1,
+      "category": "club"
+    },
+    {
+      "competition": "La Liga",
+      "year": 2018,
+      "count": 1,
+      "category": "club"
+    },
+    {
+      "competition": "La Liga",
+      "year": 2019,
+      "count": 1,
+      "category": "club"
+    },
+    {
+      "competition": "Ligue 1",
+      "year": 2022,
+      "count": 1,
+      "category": "club"
+    },
+    {
+      "competition": "Ligue 1",
+      "year": 2023,
+      "count": 1,
+      "category": "club"
+    },
+    {
+      "competition": "UEFA Champions League",
+      "year": 2006,
+      "count": 1,
+      "category": "club"
+    },
+    {
+      "competition": "UEFA Champions League",
+      "year": 2009,
+      "count": 1,
+      "category": "club"
+    },
+    {
+      "competition": "UEFA Champions League",
+      "year": 2011,
+      "count": 1,
+      "category": "club"
+    },
+    {
+      "competition": "UEFA Champions League",
+      "year": 2015,
+      "count": 1,
+      "category": "club"
+    },
+    {
+      "competition": "Copa del Rey",
+      "year": 2009,
+      "count": 1,
+      "category": "club"
+    },
+    {
+      "competition": "Copa del Rey",
+      "year": 2012,
+      "count": 1,
+      "category": "club"
+    },
+    {
+      "competition": "Copa del Rey",
+      "year": 2015,
+      "count": 1,
+      "category": "club"
+    },
+    {
+      "competition": "Copa del Rey",
+      "year": 2016,
+      "count": 1,
+      "category": "club"
+    },
+    {
+      "competition": "Copa del Rey",
+      "year": 2017,
+      "count": 1,
+      "category": "club"
+    },
+    {
+      "competition": "Copa del Rey",
+      "year": 2018,
+      "count": 1,
+      "category": "club"
+    },
+    {
+      "competition": "Coupe de France",
+      "year": 2023,
+      "count": 1,
+      "category": "club"
+    },
+    {
+      "competition": "Spanish Super Cup",
+      "year": 2005,
+      "count": 1,
+      "category": "club"
+    },
+    {
+      "competition": "Spanish Super Cup",
+      "year": 2006,
+      "count": 1,
+      "category": "club"
+    },
+    {
+      "competition": "Spanish Super Cup",
+      "year": 2009,
+      "count": 1,
+      "category": "club"
+    },
+    {
+      "competition": "Spanish Super Cup",
+      "year": 2010,
+      "count": 1,
+      "category": "club"
+    },
+    {
+      "competition": "Spanish Super Cup",
+      "year": 2011,
+      "count": 1,
+      "category": "club"
+    },
+    {
+      "competition": "Spanish Super Cup",
+      "year": 2013,
+      "count": 1,
+      "category": "club"
+    },
+    {
+      "competition": "Spanish Super Cup",
+      "year": 2016,
+      "count": 1,
+      "category": "club"
+    },
+    {
+      "competition": "Spanish Super Cup",
+      "year": 2018,
+      "count": 1,
+      "category": "club"
+    },
+    {
+      "competition": "French Super Cup",
+      "year": 2022,
+      "count": 1,
+      "category": "club"
+    },
+    {
+      "competition": "French Super Cup",
+      "year": 2023,
+      "count": 1,
+      "category": "club"
+    },
+    {
+      "competition": "UEFA Super Cup",
+      "year": 2009,
+      "count": 1,
+      "category": "club"
+    },
+    {
+      "competition": "UEFA Super Cup",
+      "year": 2011,
+      "count": 1,
+      "category": "club"
+    },
+    {
+      "competition": "UEFA Super Cup",
+      "year": 2015,
+      "count": 1,
+      "category": "club"
+    },
+    {
+      "competition": "FIFA Club World Cup",
+      "year": 2009,
+      "count": 1,
+      "category": "club"
+    },
+    {
+      "competition": "FIFA Club World Cup",
+      "year": 2011,
+      "count": 1,
+      "category": "club"
+    },
+    {
+      "competition": "FIFA Club World Cup",
+      "year": 2015,
+      "count": 1,
+      "category": "club"
+    },
+    {
+      "competition": "Leagues Cup",
+      "year": 2023,
+      "count": 1,
+      "category": "club"
+    },
+    {
+      "competition": "MLS Supporters' Shield",
+      "year": 2024,
+      "count": 1,
+      "category": "club"
+    },
+    {
+      "competition": "World Cup",
+      "year": 2022,
+      "count": 1,
+      "category": "international"
+    },
+    {
+      "competition": "Copa América",
+      "year": 2021,
+      "count": 1,
+      "category": "international"
+    },
+    {
+      "competition": "Copa América",
+      "year": 2024,
+      "count": 1,
+      "category": "international"
+    },
+    {
+      "competition": "Finalissima",
+      "year": 2022,
+      "count": 1,
+      "category": "international"
+    },
+    {
+      "competition": "Olympic Gold",
+      "year": 2008,
+      "count": 1,
+      "category": "international"
+    },
+    {
+      "competition": "Ballon d'Or",
+      "year": 2009,
+      "count": 1,
+      "category": "individual"
+    },
+    {
+      "competition": "Ballon d'Or",
+      "year": 2010,
+      "count": 1,
+      "category": "individual"
+    },
+    {
+      "competition": "Ballon d'Or",
+      "year": 2011,
+      "count": 1,
+      "category": "individual"
+    },
+    {
+      "competition": "Ballon d'Or",
+      "year": 2012,
+      "count": 1,
+      "category": "individual"
+    },
+    {
+      "competition": "Ballon d'Or",
+      "year": 2015,
+      "count": 1,
+      "category": "individual"
+    },
+    {
+      "competition": "Ballon d'Or",
+      "year": 2019,
+      "count": 1,
+      "category": "individual"
+    },
+    {
+      "competition": "Ballon d'Or",
+      "year": 2021,
+      "count": 1,
+      "category": "individual"
+    },
+    {
+      "competition": "Ballon d'Or",
+      "year": 2023,
+      "count": 1,
+      "category": "individual"
+    },
+    {
+      "competition": "European Golden Shoe",
+      "year": 2010,
+      "count": 1,
+      "category": "individual"
+    },
+    {
+      "competition": "European Golden Shoe",
+      "year": 2012,
+      "count": 1,
+      "category": "individual"
+    },
+    {
+      "competition": "European Golden Shoe",
+      "year": 2013,
+      "count": 1,
+      "category": "individual"
+    },
+    {
+      "competition": "European Golden Shoe",
+      "year": 2017,
+      "count": 1,
+      "category": "individual"
+    },
+    {
+      "competition": "European Golden Shoe",
+      "year": 2018,
+      "count": 1,
+      "category": "individual"
+    },
+    {
+      "competition": "European Golden Shoe",
+      "year": 2019,
+      "count": 1,
+      "category": "individual"
+    },
+    {
+      "competition": "World Cup Golden Ball",
+      "year": 2014,
+      "count": 1,
+      "category": "individual"
+    },
+    {
+      "competition": "World Cup Golden Ball",
+      "year": 2022,
+      "count": 1,
+      "category": "individual"
+    },
+    {
+      "competition": "FIFA The Best",
+      "year": 2019,
+      "count": 1,
+      "category": "individual"
+    },
+    {
+      "competition": "FIFA The Best",
+      "year": 2022,
+      "count": 1,
+      "category": "individual"
+    },
+    {
+      "competition": "FIFA The Best",
+      "year": 2023,
+      "count": 1,
+      "category": "individual"
+    }
+  ],
+  "cristiano_ronaldo": [
+    {
+      "competition": "Premier League",
+      "year": 2007,
+      "count": 1,
+      "category": "club"
+    },
+    {
+      "competition": "Premier League",
+      "year": 2008,
+      "count": 1,
+      "category": "club"
+    },
+    {
+      "competition": "Premier League",
+      "year": 2009,
+      "count": 1,
+      "category": "club"
+    },
+    {
+      "competition": "La Liga",
+      "year": 2012,
+      "count": 1,
+      "category": "club"
+    },
+    {
+      "competition": "La Liga",
+      "year": 2017,
+      "count": 1,
+      "category": "club"
+    },
+    {
+      "competition": "Serie A",
+      "year": 2019,
+      "count": 1,
+      "category": "club"
+    },
+    {
+      "competition": "Serie A",
+      "year": 2020,
+      "count": 1,
+      "category": "club"
+    },
+    {
+      "competition": "Saudi Pro League",
+      "year": 2026,
+      "count": 1,
+      "category": "club"
+    },
+    {
+      "competition": "UEFA Champions League",
+      "year": 2008,
+      "count": 1,
+      "category": "club"
+    },
+    {
+      "competition": "UEFA Champions League",
+      "year": 2014,
+      "count": 1,
+      "category": "club"
+    },
+    {
+      "competition": "UEFA Champions League",
+      "year": 2016,
+      "count": 1,
+      "category": "club"
+    },
+    {
+      "competition": "UEFA Champions League",
+      "year": 2017,
+      "count": 1,
+      "category": "club"
+    },
+    {
+      "competition": "UEFA Champions League",
+      "year": 2018,
+      "count": 1,
+      "category": "club"
+    },
+    {
+      "competition": "FA Cup",
+      "year": 2004,
+      "count": 1,
+      "category": "club"
+    },
+    {
+      "competition": "FA Cup",
+      "year": 2005,
+      "count": 1,
+      "category": "club"
+    },
+    {
+      "competition": "Copa del Rey",
+      "year": 2011,
+      "count": 1,
+      "category": "club"
+    },
+    {
+      "competition": "Coppa Italia",
+      "year": 2021,
+      "count": 1,
+      "category": "club"
+    },
+    {
+      "competition": "King's Cup (Saudi)",
+      "year": 2024,
+      "count": 1,
+      "category": "club"
+    },
+    {
+      "competition": "EFL Cup",
+      "year": 2006,
+      "count": 1,
+      "category": "club"
+    },
+    {
+      "competition": "EFL Cup",
+      "year": 2009,
+      "count": 1,
+      "category": "club"
+    },
+    {
+      "competition": "EFL Cup",
+      "year": 2023,
+      "count": 1,
+      "category": "club"
+    },
+    {
+      "competition": "FA Community Shield",
+      "year": 2007,
+      "count": 1,
+      "category": "club"
+    },
+    {
+      "competition": "FA Community Shield",
+      "year": 2008,
+      "count": 1,
+      "category": "club"
+    },
+    {
+      "competition": "Spanish Super Cup",
+      "year": 2012,
+      "count": 1,
+      "category": "club"
+    },
+    {
+      "competition": "Spanish Super Cup",
+      "year": 2017,
+      "count": 1,
+      "category": "club"
+    },
+    {
+      "competition": "Italian Super Cup",
+      "year": 2018,
+      "count": 1,
+      "category": "club"
+    },
+    {
+      "competition": "Italian Super Cup",
+      "year": 2020,
+      "count": 1,
+      "category": "club"
+    },
+    {
+      "competition": "UEFA Super Cup",
+      "year": 2014,
+      "count": 1,
+      "category": "club"
+    },
+    {
+      "competition": "UEFA Super Cup",
+      "year": 2016,
+      "count": 1,
+      "category": "club"
+    },
+    {
+      "competition": "UEFA Super Cup",
+      "year": 2017,
+      "count": 1,
+      "category": "club"
+    },
+    {
+      "competition": "FIFA Club World Cup",
+      "year": 2014,
+      "count": 1,
+      "category": "club"
+    },
+    {
+      "competition": "FIFA Club World Cup",
+      "year": 2016,
+      "count": 1,
+      "category": "club"
+    },
+    {
+      "competition": "FIFA Club World Cup",
+      "year": 2017,
+      "count": 1,
+      "category": "club"
+    },
+    {
+      "competition": "Arab Club Champions Cup",
+      "year": 2023,
+      "count": 1,
+      "category": "club"
+    },
+    {
+      "competition": "European Championship",
+      "year": 2016,
+      "count": 1,
+      "category": "international"
+    },
+    {
+      "competition": "UEFA Nations League",
+      "year": 2019,
+      "count": 1,
+      "category": "international"
+    },
+    {
+      "competition": "Ballon d'Or",
+      "year": 2008,
+      "count": 1,
+      "category": "individual"
+    },
+    {
+      "competition": "Ballon d'Or",
+      "year": 2013,
+      "count": 1,
+      "category": "individual"
+    },
+    {
+      "competition": "Ballon d'Or",
+      "year": 2014,
+      "count": 1,
+      "category": "individual"
+    },
+    {
+      "competition": "Ballon d'Or",
+      "year": 2016,
+      "count": 1,
+      "category": "individual"
+    },
+    {
+      "competition": "Ballon d'Or",
+      "year": 2017,
+      "count": 1,
+      "category": "individual"
+    },
+    {
+      "competition": "European Golden Shoe",
+      "year": 2008,
+      "count": 1,
+      "category": "individual"
+    },
+    {
+      "competition": "European Golden Shoe",
+      "year": 2011,
+      "count": 1,
+      "category": "individual"
+    },
+    {
+      "competition": "European Golden Shoe",
+      "year": 2014,
+      "count": 1,
+      "category": "individual"
+    },
+    {
+      "competition": "European Golden Shoe",
+      "year": 2015,
+      "count": 1,
+      "category": "individual"
+    },
+    {
+      "competition": "FIFA The Best",
+      "year": 2016,
+      "count": 1,
+      "category": "individual"
+    },
+    {
+      "competition": "FIFA The Best",
+      "year": 2017,
+      "count": 1,
+      "category": "individual"
+    }
+  ]
+}
